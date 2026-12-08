@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄色爿 | 天然植物染料的东方色彩品牌</title>
+<meta name="description" content="黄色爿是一个专注天然植物染与东方黄色美学的生活方式品牌，以栀子、槐米、黄栌等植物染料呈现温润持久的黄色织物与家居用品。">
+<meta name="keywords" content="黄色爿,植物染,天然黄色,栀子染,槐米染,东方色彩,手织布,草木染">
+<meta name="author" content="黄色爿">
+<meta name="theme-color" content="#c8a126">
+<link rel="canonical" href="https://www.huangsepan.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黄色爿 | 天然植物染料的东方色彩品牌">
+<meta property="og:description" content="黄色爿以草木为墨，把栀子、槐米与黄栌的颜色留在布上，做可以慢慢使用、慢慢变浅的黄色织物。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://www.huangsepan.com/#brand",
+      "name": "黄色爿",
+      "description": "专注天然植物染与东方黄色美学的生活方式品牌，产品涵盖手织布、围巾、家居织物与染料材料包。",
+      "url": "https://www.huangsepan.com/",
+      "logo": "https://www.huangsepan.com/logo.png",
+      "slogan": "草木有黄，慢慢用旧",
+      "foundingDate": "2016-05-18",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressLocality": "杭州",
+        "addressRegion": "浙江",
+        "streetAddress": "余杭区青山村染坊路 7 号"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.huangsepan.com/#website",
+      "name": "黄色爿",
+      "url": "https://www.huangsepan.com/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.huangsepan.com/#brand" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "黄色爿的黄色织物为什么每一批颜色略有不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为采用栀子、槐米、黄栌等植物原料手工染色，原料采摘季节、水温与媒染比例都会影响最终色泽，所以同款织物的黄色会有轻微深浅差异，这是草木染的正常特征。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "植物染的黄色织物如何清洗和保养？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议使用中性洗涤剂冷水手洗，避免长时间浸泡与阳光直射暴晒；初次清洗会有轻微浮色属于正常现象，单独清洗两次后即趋于稳定。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#c8a126;
+    --brand-deep:#8a6b10;
+    --brand-soft:#f3e6bf;
+    --accent:#3f6b52;
+    --ink:#2b2723;
+    --ink-soft:#5d564c;
+    --paper:#fbf7ee;
+    --line:#e4dcc7;
+    --shadow:0 10px 30px rgba(70,58,24,.09);
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.85;
+    font-size:clamp(15px,.65vw + 13px,17.5px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.35;letter-spacing:.02em;}
+  h2{font-size:clamp(1.35rem,2.2vw,1.85rem);margin:0 0 .6em;}
+  h3{font-size:clamp(1.05rem,1.4vw,1.22rem);margin:0 0 .5em;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,247,238,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0;flex-wrap:wrap;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.12rem;color:var(--ink);letter-spacing:.08em;}
+  .logo span.mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),#e6cf77 70%,var(--brand-soft));
+    display:grid;place-items:center;color:#fff;font-size:.78rem;letter-spacing:0;
+    box-shadow:inset 0 -6px 12px rgba(138,107,16,.25);
+  }
+  nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav a{font-size:.95rem;padding:.25rem .1rem;border-bottom:2px solid transparent;color:var(--ink-soft);}
+  nav a:hover,nav a:focus-visible{border-bottom-color:var(--brand);color:var(--brand-deep);text-decoration:none;}
+  .burger{margin-left:auto;display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:.5rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;}
+  .search{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;}
+  .search input{border:none;outline:none;background:none;font-family:inherit;font-size:.9rem;width:clamp(90px,18vw,190px);color:var(--ink);}
+  .search button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-family:inherit;font-size:.85rem;cursor:pointer;}
+  .search button:hover{background:var(--brand-deep);}
+  .tip{font-size:.82rem;color:var(--ink-soft);}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+    background:
+      radial-gradient(120% 80% at 85% 0%,rgba(200,161,38,.22),transparent 60%),
+      linear-gradient(180deg,#fdfaf2,#fbf7ee);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center;}
+  .kicker{display:inline-block;font-size:.8rem;letter-spacing:.24em;color:var(--brand-deep);border:1px solid var(--brand);border-radius:999px;padding:.2rem .85rem;margin-bottom:1rem;}
+  h1{font-size:clamp(2rem,4.6vw,3.1rem);margin:0 0 .5em;letter-spacing:.04em;}
+  h1 em{font-style:normal;color:var(--brand-deep);}
+  .lede{font-size:1.02rem;color:var(--ink-soft);max-width:34em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .btn{
+    display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;
+    border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;
+    font-family:inherit;transition:transform .2s,background .2s,box-shadow .2s;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn.ghost{background:transparent;color:var(--brand-deep);}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+  .hero-figure img{aspect-ratio:4/3.2;object-fit:cover;width:100%;}
+  .hero-note{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(251,247,238,.94);
+    border-radius:12px;padding:.6rem .9rem;font-size:.82rem;color:var(--ink-soft);max-width:15rem;
+  }
+  .hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;color:var(--ink-soft);font-size:.88rem;}
+  .hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:700;}
+
+  /* sections */
+  section{padding:clamp(2.6rem,5.5vw,4.6rem) 0;}
+  section.alt{background:#fffdf7;border-block:1px solid var(--line);}
+  .sec-head{max-width:44em;margin-bottom:2rem;}
+  .sec-head p{color:var(--ink-soft);}
+
+  /* story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .story-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .story-grid img{aspect-ratio:5/4;object-fit:cover;}
+  .quote{
+    border-left:3px solid var(--brand);padding:.2rem 0 .2rem 1.1rem;margin:1.4rem 0;
+    color:var(--brand-deep);font-size:1.02rem;
+  }
+  .facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+  .facts li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);}
+  .facts li::before{content:"◆";color:var(--brand);font-size:.7rem;line-height:1.9;}
+
+  /* cards / filter */
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.4rem 1rem;font-size:.88rem;font-family:inherit;color:var(--ink-soft);
+    cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.8rem);}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+  .card img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s;}
+  .card:hover img{transform:scale(1.04);}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+  .tag{font-size:.74rem;letter-spacing:.12em;color:var(--brand-deep);background:var(--brand-soft);border-radius:999px;padding:.1rem .6rem;align-self:flex-start;margin-bottom:.5rem;}
+  .card p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem;}
+  .like{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+    font-family:inherit;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+  }
+  .like:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .like.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty{padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.9rem,2.4vw,1.6rem);counter-reset:step;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:.78rem;letter-spacing:.18em;color:var(--brand-deep);display:block;margin-bottom:.5rem;
+  }
+  .step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+  /* collection list */
+  .rows{display:grid;gap:1rem;}
+  .row{
+    display:grid;grid-template-columns:88px 1fr auto;gap:1.1rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .row:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+  .row .thumb{width:88px;height:66px;border-radius:10px;object-fit:cover;}
+  .row h3{margin:0 0 .15em;font-size:1rem;}
+  .row p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+  .fav{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+    font-family:inherit;font-size:.83rem;cursor:pointer;color:var(--ink-soft);white-space:nowrap;transition:all .2s;
+  }
+  .fav:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .fav.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+  /* journal */
+  .journal{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.6vw,2rem);}
+  .post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .post img{aspect-ratio:16/9;object-fit:cover;}
+  .post .body{padding:1.1rem 1.2rem 1.3rem;}
+  .post time{font-size:.78rem;letter-spacing:.1em;color:var(--brand-deep);}
+  .post p{font-size:.9rem;color:var(--ink-soft);}
+  .post .more{font-size:.85rem;font-weight:700;}
+
+  /* faq */
+  .faq{max-width:52em;}
+  .q{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .q button{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;cursor:pointer;
+    font-family:inherit;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  }
+  .q button::after{content:"+";color:var(--brand-deep);font-size:1.1rem;line-height:1;}
+  .q.open button::after{content:"–";}
+  .q .a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+  .q.open .a{max-height:320px;padding-bottom:1rem;}
+  .q .a p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);}
+  .info-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;font-size:.93rem;color:var(--ink-soft);}
+  .info-list strong{color:var(--ink);display:block;font-size:.83rem;letter-spacing:.1em;}
+  .copy-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+
+  footer.site{background:#26221c;color:#e9e2cf;padding:2.6rem 0 2rem;font-size:.88rem;}
+  footer.site a{color:#e0cd8a;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  .foot-grid h3{color:#fff;font-size:.95rem;letter-spacing:.1em;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#b7ae98;font-size:.8rem;}
+
+  /* toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#26221c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .top{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+    box-shadow:var(--shadow);font-size:1rem;display:none;z-index:70;
+  }
+  .top.show{display:block;}
+
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .story-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:block;}
+    nav{width:100%;display:none;order:5;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.4rem;}
+    nav a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line);}
+    .search{margin-left:0;order:6;width:100%;margin-top:.5rem;}
+    .search input{width:100%;}
+    .cards,.journal,.contact-grid,.steps{grid-template-columns:1fr;}
+    .row{grid-template-columns:64px 1fr;grid-template-areas:"img text" ". fav";}
+    .row .thumb{width:64px;height:52px;grid-area:img;}
+    .row .row-text{grid-area:text;}
+    .row .fav{grid-area:fav;justify-self:start;margin-top:.4rem;}
+    .hero-stats{gap:1.4rem;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="黄色爿 品牌首页">
+      <span class="mark" aria-hidden="true">黄爿</span>
+      黄色爿
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">菜单</button>
+    <nav id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌缘起</a></li>
+        <li><a href="#craft">染材与作品</a></li>
+        <li><a href="#process">草木工序</a></li>
+        <li><a href="#collection">织物系列</a></li>
+        <li><a href="#journal">黄色手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">到访染坊</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search" aria-label="站内搜索">
+      <input id="searchInput" type="search" placeholder="搜索染材或织物" aria-label="搜索染材或织物">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+  <div class="wrap"><p class="tip" id="searchTip" role="status" aria-live="polite" style="display:none;padding-bottom:.7rem;"></p></div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">草木染色 · 东方黄</span>
+        <h1>黄色爿：把草木的黄<em>留在布上</em></h1>
+        <p class="lede">黄色爿创立于青山村的一间染坊，用栀子、槐米、黄栌与姜黄反复试色，把介于秋叶与蜜蜡之间的黄色，做成长久可用的手织布、围巾和家居织物。我们相信黄色不刺眼，它应当像一盏灯，安静地待在房间里。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#craft">看看染材</a>
+          <a class="btn ghost" href="#collection">浏览织物系列</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2016</b>染坊起步</div>
+          <div><b>37</b>种黄色配方</div>
+          <div><b>12</b>道手工工序</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=1200&q=70" alt="黄色爿染坊里悬挂晾晒的天然黄色手织布" loading="eager" width="1200" height="960">
+        <figcaption class="hero-note">晾布架上的栀子染棉布，第三天，颜色正从浅杏转向暖黄。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>品牌缘起：为什么叫“黄色爿”</h2>
+        <p>“爿”是劈开的木片，也是半边的意思。我们把它理解为一片布、一段木、一块被光照亮的地方。黄色爿这个名字，来自染坊门口那块被树脂染成暖黄的旧木板。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>2016 年春天，我们在浙北的山坳里租下一间废弃的笋干作坊，屋顶漏雨，墙角堆着旧木料。第一锅栀子染液煮出来时，整间屋子都是甜香，木梁上留下一道浅浅的黄痕。后来我们把这块带黄痕的木板挂在门上，写上“爿”字，就算开了张。</p>
+          <p>黄色爿不做快消式的彩色，而是围绕一个颜色做深：从染材的采摘季节，到媒染的比例，再到晾晒的湿度，一遍遍记录。九年过去，染坊留下了三十七种黄色配方，颜色从嫩姜黄、秋槐黄，到偏褐的烟黄与发暗的陈栌黄。</p>
+          <p class="quote">“黄色不是季节限定，它应该能被用旧、被洗淡，然后留下使用者自己的痕迹。”</p>
+          <ul class="facts">
+            <li>主理人原为织物修复师，专攻天然纤维的补色与固色。</li>
+            <li>染坊采用雨水收集与循环水洗，废染液经沉淀后回用于苗圃浇灌。</li>
+            <li>与本地十余户种植户签订栀子、槐米保价收购。</li>
+            <li>所有织物均标注染材、批次与经纬密度，方便日后补色。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1605001011156-cbf0b0f67a51?auto=format&fit=crop&w=1000&q=70" alt="黄色爿染坊内成排的天然黄色织物与木质晾架" loading="lazy" width="1000" height="800">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>染材与作品：黄色的六种来处</h2>
+        <p>植物染的黄色很少是单一的。同一株植物，用花、用果、用茎，颜色都会不同。黄色爿把常用染材整理成卡片，随时可以按染材类型筛选。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="按染材类型筛选作品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="flower">花与果</button>
+        <button class="chip" data-filter="bark">树皮与根</button>
+        <button class="chip" data-filter="stem">茎叶与香辛</button>
+      </div>
+      <div class="cards" id="cards">
+        <article class="card" data-cat="flower">
+          <img src="https://images.unsplash.com/photo-1596438459194-f275f413d6ff?auto=format&fit=crop&w=800&q=70" alt="栀子果实与黄色爿栀子染棉布的暖黄色样品" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="tag">花与果</span>
+            <h3>栀子染 · 暖蜜黄</h3>
+            <p>采成熟栀子果破壳取仁，温水浸泡一夜再慢煮。染出的黄色明亮而不扎眼，是我们最经典的一号黄。</p>
+            <div class="card-meta">
+              <button class="like" type="button" aria-pressed="false">♡ <span class="n">128</span></button>
+              <span>批次 G-26</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="flower">
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=70" alt="槐米花蕾晒干后用于黄色爿槐米染的黄色织物" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="tag">花与果</span>
+            <h3>槐米染 · 嫩秋黄</h3>
+            <p>未开的花蕾含黄酮最多，加少量明矾媒染后得到清亮的嫩黄，适合轻薄夏布与手帕。</p>
+            <div class="card-meta">
+              <button class="like" type="button" aria-pressed="false">♡ <span class="n">96</span></button>
+              <span>批次 H-19</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="bark">
+          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=70" alt="黄栌树皮与黄色爿烟黄色手织布的自然光照片" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="tag">树皮与根</span>
+            <h3>黄栌染 · 烟褐黄</h3>
+            <p>黄栌木屑与树皮久煮，颜色偏土，带一点褐。加铁媒染后更深，像老信封的纸色。</p>
+            <div class="card-meta">
+              <button class="like" type="button" aria-pressed="false">♡ <span class="n">74</span></button>
+              <span>批次 Q-31</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="stem">
+          <img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=800&q=70" alt="姜黄根茎切片与黄色爿姜黄染的明亮黄色布料" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="tag">茎叶与香辛</span>
+            <h3>姜黄染 · 明亮姜黄</h3>
+            <p>姜黄素着色力强，少量即可得到饱满的黄。我们把它用在小件织物上，避免大面积过于抢眼。</p>
+            <div class="card-meta">
+              <button class="like" type="button" aria-pressed="false">♡ <span class="n">152</span></button>
+              <span>批次 J-08</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="stem">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="草本茎叶与黄色爿淡黄色棉麻围巾的细节" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="tag">茎叶与香辛</span>
+            <h3>荩草染 · 清浅草黄</h3>
+            <p>荩草茎叶染出的黄带一点绿意，是最接近新芽的颜色，适合做春夏的薄围巾与衬布。</p>
+            <div class="card-meta">
+              <button class="like" type="button" aria-pressed="false">♡ <span class="n">63</span></button>
+              <span>批次 C-14</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="bark">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="树皮与根材在黄色爿染锅中煮出深金黄色染液" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="tag">树皮与根</span>
+            <h3>柘木染 · 沉金黄</h3>
+            <p>柘木心材染色沉稳，接近古书里说的“柘黄”。我们用它做桌旗与靠垫，耐看也耐洗。</p>
+            <div class="card-meta">
+              <button class="like" type="button" aria-pressed="false">♡ <span class="n">88</span></button>
+              <span>批次 Z-22</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty" hidden>没有匹配的染材作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>草木工序：一块黄色布的十二道手</h2>
+        <p>从原料到成品，黄色爿坚持不赶工。以下四段是核心环节，剩下的退浆、捶布、锁边、检验等工序在染坊内完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>选材与配比</h3><p>按纤维种类决定染材克重，棉麻需更多染液，丝毛则要降低温度，避免纤维受损。</p></div>
+        <div class="step"><h3>浸煮与取色</h3><p>文火慢煮两至三小时，期间不断搅动，让色素均匀析出，滤去渣滓后得到清亮染液。</p></div>
+        <div class="step"><h3>媒染定色</h3><p>以明矾、铁、石灰水等天然媒染剂分次处理，同一锅染液可得到深浅不一的黄。</p></div>
+        <div class="step"><h3>晾晒与固色</h3><p>阴干为主，避免暴晒褪色；成品再经一次冷洗固色，标注批次后才进入库房。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="collection">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>织物系列：可以带回家的黄色</h2>
+        <p>黄色爿的每件织物都附有染材说明与洗护卡片。点击右侧的收藏按钮，可以先把想看的系列记下来。</p>
+      </div>
+      <div class="rows">
+        <article class="row">
+          <img class="thumb" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=400&q=60" alt="黄色爿栀子染手织棉麻桌旗的折叠细节" loading="lazy" width="400" height="300">
+          <div class="row-text">
+            <h3>栀子桌旗 · 暖蜜黄</h3>
+            <p>手织棉麻，宽 32cm，三种长度可选。栀子染的黄色在木桌上显得温润，适合日常餐桌与茶席。</p>
+          </div>
+          <button class="fav" type="button" aria-pressed="false">收藏</button>
+        </article>
+        <article class="row">
+          <img class="thumb" src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=400&q=60" alt="黄色爿槐米染薄棉围巾的自然黄色质地" loading="lazy" width="400" height="300">
+          <div class="row-text">
+            <h3>槐米薄围巾 · 嫩秋黄</h3>
+            <p>双层薄棉，透气轻盈。颜色来自未开槐米花蕾，围在颈间像一小片被晒暖的空气。</p>
+          </div>
+          <button class="fav" type="button" aria-pressed="false">收藏</button>
+        </article>
+        <article class="row">
+          <img class="thumb" src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=400&q=60" alt="黄色爿黄栌染靠垫套的烟黄色布面" loading="lazy" width="400" height="300">
+          <div class="row-text">
+            <h3>黄栌靠垫套 · 烟褐黄</h3>
+            <p>粗织棉布，配隐形拉链。颜色偏沉，放在素色沙发或木椅上，能把光线收住。</p>
+          </div>
+          <button class="fav" type="button" aria-pressed="false">收藏</button>
+        </article>
+        <article class="row">
+          <img class="thumb" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=400&q=60" alt="黄色爿手工草木染材料包与栀子染样品" loading="lazy" width="400" height="300">
+          <div class="row-text">
+            <h3>草木染材料包 · 三种黄</h3>
+            <p>含栀子、槐米、姜黄与媒染剂、无字棉帕两块，附手写步骤说明，适合初学体验。</p>
+          </div>
+          <button class="fav" type="button" aria-pressed="false">收藏</button>
+        </article>
+      </div>
+      <div class="copy-bar">
+        <button class="btn ghost" id="copyLink" type="button">复制本页链接</button>
+        <span class="tip">分享给同样喜欢黄色的朋友</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>黄色手记：染坊里的季节记录</h2>
+        <p>我们按季记录染材生长、染液变化与织物的使用情况，也顺手写下与黄色有关的日常观察。</p>
+      </div>
+      <div class="journal">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=70" alt="秋天山野中变黄的树冠与黄色爿染材采集笔记" loading="lazy" width="900" height="506">
+          <div class="body">
+            <time datetime="2026-11-12">2026 年 11 月 · 山野</time>
+            <h3>黄栌叶落之后，才轮到树皮</h3>
+            <p>很多人以为黄栌的黄来自红叶，其实我们更常用的是枝干与树皮。入秋采枝，去叶留皮，煮出的颜色低沉，像一封放久了的信。今年雨水少，树皮色深，批次 Q-31 比往年更偏褐。</p>
+            <a class="more" href="#craft">查看对应染材 →</a>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=900&q=70" alt="室内木质桌面上摆放的黄色爿黄色织物与茶器" loading="lazy" width="900" height="506">
+          <div class="body">
+            <time datetime="2026-10-03">2026 年 10 月 · 使用</time>
+            <h3>黄色在家里待久了会变成什么样</h3>
+            <p>我们把同批次的桌旗分给六位朋友使用半年，再收回来对比。常洗那块浅了半度，靠窗那块边缘被晒出温柔的褪色，反而更好看。植物染的黄不会永远鲜亮，但它会慢慢长成你家的颜色。</p>
+            <a class="more" href="#collection">了解织物系列 →</a>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=900&q=70" alt="染坊花圃里种植的栀子树与黄色爿染材来源" loading="lazy" width="900" height="506">
+          <div class="body">
+            <time datetime="2026-09-18">2026 年 9 月 · 染材</time>
+            <h3>栀子丰收，但今年我们只做小批量</h3>
+            <p>村里栀子树今年挂果多，收购价却没压。我们按保价收了三百斤，只够做两个小批次。宁可少做，也不想用外地果混进去。染坊的规矩是先对色卡，再开锅。</p>
+            <a class="more" href="#story">读品牌缘起 →</a>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=70" alt="手写染布记录本与黄色爿黄色布样色卡" loading="lazy" width="900" height="506">
+          <div class="body">
+            <time datetime="2026-08-05">2026 年 8 月 · 工艺</time>
+            <h3>同一种黄，为什么染三次都不一样</h3>
+            <p>水温、pH 值、布的新旧，甚至晾晒当天的风，都会影响最终色泽。我们不追求每批完全一致，而是在色卡上标出允许的深浅区间。这块布是哪一锅染的，卡片上都写得清清楚楚。</p>
+            <a class="more" href="#process">看草木工序 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于植物染的黄色，客人问得最多的几个问题，整理在下面。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="q">
+          <button type="button" aria-expanded="false">每一批黄色都略有不同，是正常的吗？</button>
+          <div class="a"><p>正常。栀子、槐米、黄栌的色素会随采摘季节、水温与媒染比例变化，同款织物可能有轻微深浅差。我们会在批次卡上标注可接受色差范围，介意的话可在下单前索取当前批次样布。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">植物染的黄色织物怎么清洗？</button>
+          <div class="a"><p>建议中性洗涤剂冷水手洗，不要长时间浸泡，避免太阳直射暴晒。头两次清洗出现轻微浮色属正常现象，单独洗两遍后基本稳定。洗净后阴干，不要用漂白剂。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">黄色爿会做其他颜色吗？</button>
+          <div class="a"><p>会，但目前主色仍是黄色。我们以黄色为线索，搭配少量靛蓝与茜草红做辅助，坚持一种颜色做深，比同时铺开很多颜色更踏实。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">可以去染坊现场体验吗？</button>
+          <div class="a"><p>可以。染坊在杭州余杭青山村，每周六开放半日体验，需提前预约。体验内容为栀子染小方巾与色卡对比，适合亲子与朋友同行。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">定制和补色服务怎么申请？</button>
+          <div class="a"><p>把织物照片、尺寸与使用年数发到品牌邮箱，我们会判断能否补色。植物染可以补色，但很难完全复原，通常会给出“接近原色”或“转深色”两种方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>到访染坊</h2>
+        <p>如果刚好路过杭州，欢迎来看看晾布架上的黄色。参观免费，体验课程需预约。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li><strong>染坊地址</strong>浙江省杭州市余杭区青山村染坊路 7 号</li>
+            <li><strong>开放时间</strong>周三至周日 10:00–17:30，周一、周二修整</li>
+            <li><strong>体验课程</strong>每周六 13:30 开始，约 2.5 小时</li>
+            <li><strong>品牌邮箱</strong>hello@huangsepan.com</li>
+            <li><strong>咨询电话</strong>0571-8800-2618</li>
+          </ul>
+          <div class="copy-bar">
+            <button class="btn ghost" id="copyAddr" type="button">复制地址</button>
+            <button class="btn ghost" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="黄色爿染坊室内空间，木桌与黄色织物成品陈列" loading="lazy" width="1000" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>黄色爿</h3>
+      <p style="color:#c9c0aa;">以草木为墨，把黄色留在布上。让一件织物慢慢用旧，也慢慢长出主人的痕迹。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#story">品牌缘起</a></li>
+        <li><a href="#craft">染材与作品</a></li>
+        <li><a href="#collection">织物系列</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关注与联络</h3>
+      <ul>
+        <li><a href="#contact">到访染坊</a></li>
+        <li><a href="mailto:hello@huangsepan.com">hello@huangsepan.com</a></li>
+        <li>杭州市余杭区青山村染坊路 7 号</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2016–2026 黄色爿 版权所有</span>
+    <span>植物染 · 手织布 · 东方黄</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索前端过滤：按标题与描述匹配卡片 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var empty = document.getElementById('empty');
+
+  function runSearch(q){
+    q = q.trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.hidden = false; });
+      searchTip.style.display = 'none';
+      empty.hidden = true;
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase() + ' ' + (c.querySelector('img').alt || '').toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      c.hidden = !ok;
+      if(ok) hit++;
+    });
+    searchTip.style.display = 'block';
+    searchTip.textContent = hit > 0
+      ? '找到 ' + hit + ' 个与“' + q + '”相关的染材作品，已为你筛选。'
+      : '暂时没有与“' + q + '”相关的作品，可以试试栀子、槐米、黄栌或姜黄。';
+    empty.hidden = hit !== 0;
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+    document.getElementById('craft').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      runSearch('');
+    }
+  });
+
+  /* 染材标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var hit = 0;
+      cards.forEach(function(c){
+        var ok = (f === 'all' || c.getAttribute('data-cat') === f) && !c.dataset.searchHidden;
+        c.hidden = !ok;
+        if(ok) hit++;
+      });
+      empty.hidden = hit !== 0;
+      searchInput.value = '';
+      searchTip.style.display = 'none';
+    });
+  });
+
+  /* 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like'), function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var cur = parseInt(n.textContent, 10);
+      var on = btn.classList.toggle('on');
+      n.textContent = on ? cur + 1 : cur - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，谢谢喜欢这个颜色' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* 复制链接 / 地址 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }, function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动选择文本'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(location.href, '页面链接已复制');
+  });
+  document.getElementById('copyAddr').addEventListener('click', function(){
+    copyText('浙江省杭州市余杭区青山村染坊路 7 号', '染坊地址已复制');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '黄色爿 · 草木染的东方黄', text: '一块可以慢慢用旧的黄色织物。', url: location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('已打开分享面板');
+      }, function(){});
+    } else {
+      copyText(location.href, '当前浏览器不支持直接分享，链接已复制');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('#faqList .q'), function(item){
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
